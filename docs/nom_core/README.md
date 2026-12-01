@@ -34,13 +34,18 @@ so their headers can be included directly when needed. There is no umbrella macr
 
 | Repository | Re-exported modules | Guide |
 | --- | --- | --- |
-| `base` | `nom.config_types`, `nom.url` | [Common types and utilities](../../external/base/README.md) |
+| `base` | `nom.config_types`, `nom.util` | [Common types and utilities](../../external/base/README.md) |
 | `assembly` | `nom.assembly` | [Component composition and event routing](../../external/assembly/README.md) |
 | `spd_logger` | `nom.spd_logger` | [Operational logging](../../external/spd_logger/README.md) |
 | `json_config` | `nom.json_config` | [JSON configuration](../../external/json_config/README.md) |
 
 A consumer can still link and import individual components when it needs a narrower set
 of dependencies. Re-exports preserve the original types, names and module ownership.
+
+## Configuration paths
+
+`nom::config_path` maps to a JSON string. Reading uses the same home-prefix expansion as C++
+construction. Writing emits the stored path.
 
 ## Logging configuration
 
