@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-02
+
+- Re-export `nom.util` through `nom.core` for URLs, home-prefix expansion, and plain or gzip file streams.
+- Map `nom::config_path` to a JSON string using the same home-prefix expansion as C++ construction.
+- Pin `base` v0.7.1, `json_config` v0.7.3, and `spd_logger` v0.9.3.
+
 ## [0.3.2] - 2026-11-24
 
 - Support CMake 4.5 native `import std` and retain CMake 4.4 support through cmake_template v0.14.1.
