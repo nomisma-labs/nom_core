@@ -3,7 +3,7 @@
 <!-- repo-description:begin -->
 `nom_core` integrates the `base`, `assembly`, `spd_logger` and `json_config` repositories.
 It pins their compatible releases. The `nom.core` facade and `nom::core` CMake target expose
-their public APIs, with JSON mappings for paths and logging in facade partitions.
+their public APIs, including configuration paths from `json_config`. The facade adds JSON mappings for logging.
 <!-- repo-description:end -->
 
 Read and follow the rules every Nomisma repo shares: @docs/kit/agents.md

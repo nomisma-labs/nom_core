@@ -9,5 +9,4 @@ export import nom.assembly;
 export import nom.spd_logger;
 export import nom.json_config;
 
-export import :config_path;
 export import :log_config;

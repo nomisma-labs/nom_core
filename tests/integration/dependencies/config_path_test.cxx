@@ -28,20 +28,3 @@ TEST_CASE("JSON path fields use the C++ home-prefix expansion")
     const nlohmann::json written = config;
     REQUIRE(written.at("destination") == expected.path);
 }
-
-TEST_CASE("An unknown account spelling survives a JSON round-trip")
-{
-    const nlohmann::json input = "~no-such-nomisma-test-account/capture";
-    const auto path = input.get<nom::config_path>();
-    const nlohmann::json written = path;
-    REQUIRE(written == input);
-}
-
-TEST_CASE("A non-string JSON value leaves an existing configuration path intact")
-{
-    nom::config_path path{"capture/original.gz"};
-    const nlohmann::json invalid = 17;
-    REQUIRE_THROWS_AS(invalid.get_to(path), nlohmann::json::type_error);
-    const std::string& value = path;
-    REQUIRE(value == "capture/original.gz");
-}

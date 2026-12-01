@@ -6,8 +6,8 @@
 these components.
 <!-- repo-description:end -->
 
-The `nom.core` module re-exports their public C++ modules and supplies JSON mappings for
-configuration paths and logging. Link the `nom::core` CMake target and use `import nom.core;`.
+The `nom.core` module re-exports their public C++ modules, including the JSON path mapping,
+and supplies the JSON mappings for logging. Link the `nom::core` CMake target and use `import nom.core;`.
 Macro users still include the owning library's header directly, such as
 `<json_config/config.h>` or `<spd_logger/logging.h>`, before module imports.
 
@@ -21,7 +21,7 @@ and source or installed-package consumption.
 | `base` | `v0.7.1` | Common types and utilities |
 | `assembly` | `v0.6.1` | Component composition and event routing |
 | `spd_logger` | `v0.9.3` | Operational logging |
-| `json_config` | `v0.7.3` | JSON configuration mapping, loading and generation |
+| `json_config` | `v0.8.0` | JSON configuration mapping, loading and generation |
 
 Dependencies are Git submodules under `external/`. CMake declares all four pins before
 loading them, so `spd_logger` and `json_config` share the selected `base` instance.

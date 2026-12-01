@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-02
+
+- Re-export the JSON path mapping from `json_config` v0.8.0 through `nom.core`.
+
 ## [0.4.0] - 2026-12-02
 
 - Re-export `nom.util` through `nom.core` for URLs, home-prefix expansion, and plain or gzip file streams.
