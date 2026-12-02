@@ -20,7 +20,7 @@ and source or installed-package consumption.
 | --- | --- | --- |
 | `base` | `v0.9.0` | Common types and utilities |
 | `assembly` | `v0.6.1` | Component composition and event routing |
-| `spd_logger` | `v0.11.0` | Operational logging |
+| `spd_logger` | `v0.11.1` | Operational logging |
 | `json_config` | `v0.9.1` | JSON configuration mapping, loading and generation |
 
 Dependencies are Git submodules under `external/`. CMake declares all four pins before
