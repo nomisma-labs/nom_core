@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-03
+
+- Expose `LFATAL` to `nom.core` consumers through `spd_logger` v0.11.0 and its logging header.
+
 ## [0.6.0] - 2026-12-02
 
 - Expose `nom::clock` through `nom.core` and pin `base` v0.9.0, `json_config` v0.9.1 and `spd_logger` v0.10.1.
