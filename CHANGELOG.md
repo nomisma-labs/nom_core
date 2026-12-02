@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-02
+
+- Map the log file destination as `log.file.path` and re-export `nom::cfg_path` with the updated dependencies.
+
 ## [0.4.1] - 2026-12-02
 
 - Re-export the JSON path mapping from `json_config` v0.8.0 through `nom.core`.

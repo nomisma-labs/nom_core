@@ -44,7 +44,7 @@ of dependencies. Re-exports preserve the original types, names and module owners
 
 ## Configuration paths
 
-`nom.core` re-exports the `nom::config_path` string mapping from `nom.json_config`. Reading uses the same home-prefix expansion as C++
+`nom.core` re-exports the `nom::cfg_path` string mapping from `nom.json_config`. Reading uses the same home-prefix expansion as C++
 construction. Writing emits the stored path.
 
 ## Logging configuration
@@ -71,7 +71,7 @@ For example:
 {
   "log": {
     "level": "info",
-    "file": {"name": "capture.log", "rotation_size": 10485760}
+    "file": {"path": "capture.log", "rotation_size": 10485760}
   }
 }
 ```

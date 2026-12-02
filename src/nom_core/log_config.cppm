@@ -26,6 +26,6 @@ export namespace nom
                       {log_level::error, "ERROR"},
                       {log_level::always, "ALWAYS"}})
 
-    NOM_JCONFIG(logfile_config, name, rotation_size)
+    NOM_JCONFIG(logfile_config, path, rotation_size)
     NOM_JCONFIG(log_config, level, file)
 } // namespace nom

@@ -8,22 +8,22 @@
 import std;
 import nom.core;
 
-namespace config_path_test
+namespace cfg_path_test
 {
     struct capture_config
     {
-        nom::config_path destination;
+        nom::cfg_path destination;
     };
 
     NOM_JCONFIG(capture_config, destination)
-} // namespace config_path_test
+} // namespace cfg_path_test
 
 TEST_CASE("JSON path fields use the C++ home-prefix expansion")
 {
     const std::string spelling = "~//capture/../trades/";
-    const nom::config_path expected{spelling};
+    const nom::cfg_path expected{spelling};
     const nlohmann::json input = {{"destination", spelling}};
-    const auto config = input.get<config_path_test::capture_config>();
+    const auto config = input.get<cfg_path_test::capture_config>();
     REQUIRE(config.destination.path == expected.path);
     const nlohmann::json written = config;
     REQUIRE(written.at("destination") == expected.path);

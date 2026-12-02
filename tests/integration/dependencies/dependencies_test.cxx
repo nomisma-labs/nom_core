@@ -76,12 +76,13 @@ TEST_CASE("Core logging mappings round-trip nested file settings")
 {
     const auto input = nlohmann::json::parse(R"({
         "message": "ready",
-        "log": {"level": "WARN", "file": {"name": "capture.log", "rotation_size": 4096}}
+        "log": {"level": "WARN", "file": {"path": "~/logs/capture.log", "rotation_size": 4096}}
     })");
     const auto config = input.get<test_config>();
     CHECK(*config.log->level == nom::log_level::warn);
     REQUIRE(config.log->file.has_value());
-    CHECK(config.log->file->name == "capture.log");
+    const auto expected_path = nom::resolve_home_prefix("~/logs/capture.log");
+    CHECK(config.log->file->path.path == expected_path);
     REQUIRE(config.log->file->rotation_size.has_value());
     CHECK(config.log->file->rotation_size->get() == 4096);
     CHECK(config.log->validate().has_value());
@@ -89,6 +90,7 @@ TEST_CASE("Core logging mappings round-trip nested file settings")
     const nlohmann::json output = config;
     auto expected = input;
     expected["log"]["level"] = "warn";
+    expected["log"]["file"]["path"] = expected_path;
     CHECK(output == expected);
     CHECK(nlohmann::json(output.get<test_config>()) == expected);
 }
