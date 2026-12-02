@@ -99,7 +99,7 @@ Keep the same selection when adding services that also depend on core components
 - `src/nom_core/log_config.cppm`: logging configuration integration partition.
 - `external/`: pinned component repositories and their dependencies.
 - `tests/integration/dependencies/`: a consumer linked only to `nom::core` and importing only
-  `nom.core` alongside `std`; exercises configuration, URL utilities, assembly routing and
+  `nom.core` alongside `std`; exercises the platform clock, configuration, URL utilities, assembly routing and
   logging, including nested logging configuration round-trips and invalid levels.
 - `docs/nom_core/` and `tools/nom_core/`: repository documentation and tools.
 

@@ -7,4 +7,4 @@ nom_lib(core IMPORT_STD STATIC
         nom::assembly nom::spd_logger nom::json_config)
 set_target_properties(core PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
-nom_install_package(TARGETS core DEPENDENCIES "base 0.8" assembly "spd_logger 0.10" "json_config 0.9")
+nom_install_package(TARGETS core DEPENDENCIES "base 0.9" assembly "spd_logger 0.10.1" "json_config 0.9.1")

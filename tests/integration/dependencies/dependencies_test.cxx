@@ -9,6 +9,8 @@
 import std;
 import nom.core;
 
+static_assert(nom::clock::ts(nom::clock::from_ts(-1)) == -1);
+
 struct test_config
 {
     nom::cfg_defaulted<nom::cfg_string> message{"default"};

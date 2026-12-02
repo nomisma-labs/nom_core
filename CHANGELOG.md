@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-02
+
+- Expose `nom::clock` through `nom.core` and pin `base` v0.9.0, `json_config` v0.9.1 and `spd_logger` v0.10.1.
+
 ## [0.5.0] - 2026-12-02
 
 - Map the log file destination as `log.file.path` and re-export `nom::cfg_path` with the updated dependencies.
