@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.7.2] - 2026-12-03
+
+- Clarify the scope of the core facade in the repository instructions.
+
 ## [0.7.1] - 2026-12-03
 
 - Pin `spd_logger` v0.11.1 for best-effort fatal logging through the selected logger.
