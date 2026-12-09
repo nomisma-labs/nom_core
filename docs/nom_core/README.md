@@ -29,8 +29,8 @@ import nom.core;
 ```
 
 `nom::core` propagates the component libraries, include directories and compile settings.
-It also exposes the header-only `nom::base_enum` and `nom::base_force_inline` dependencies,
-so their headers can be included directly when needed. There is no umbrella macro header.
+Through `nom::util`, it exposes `nom::base_headers` for enum, forced-inlining and compiler
+workaround macros. Include the header for the macros you use.
 
 | Repository | Re-exported modules | Guide |
 | --- | --- | --- |

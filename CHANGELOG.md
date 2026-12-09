@@ -6,6 +6,10 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 
 ## [Unreleased]
 
+## [0.7.4] - 2026-12-09
+
+- Expose the shared macro headers through `nom::base_headers` from `base` v0.11.0. Pin `spd_logger` v0.11.3 and `json_config` v0.9.3.
+
 ## [0.7.3] - 2026-12-09
 
 - Pin `base` v0.10.0, `json_config` v0.9.2 and `spd_logger` v0.11.2.
