@@ -11,17 +11,17 @@ and supplies the JSON mappings for logging. Link the `nom::core` CMake target an
 Macro users still include the owning library's header directly, such as
 `<json_config/config.h>` or `<spd_logger/logging.h>`, before module imports.
 
-See the [usage guide](docs/nom_core/README.md) for the exported modules, configuration mapping,
+See the [usage guide][nom-core] for the exported modules, configuration mapping,
 and source or installed-package consumption.
 
 ## Dependencies
 
 | Repository | Pin | Purpose |
 | --- | --- | --- |
-| `base` | `v0.11.0` | Common types and utilities |
-| `assembly` | `v0.6.1` | Component composition and event routing |
-| `spd_logger` | `v0.11.3` | Operational logging |
-| `json_config` | `v0.9.3` | JSON configuration mapping, loading and generation |
+| `base` | `v0.11.1` | Common types and utilities |
+| `assembly` | `v0.6.3` | Component composition and event routing |
+| `spd_logger` | `v0.11.4` | Operational logging |
+| `json_config` | `v0.9.4` | JSON configuration mapping, loading and generation |
 
 Dependencies are Git submodules under `external/`. CMake declares all four pins before
 loading them, so `spd_logger` and `json_config` share the selected `base` instance.
@@ -29,7 +29,7 @@ Dependency applications and tests remain disabled by default when composed into 
 
 ## Build
 
-Install the tools listed in the [build guide](docs/kit/build.md#toolchain), then run:
+Install the tools listed in the [build guide][toolchain], then run:
 
 ```bash
 git submodule update --init --recursive
@@ -41,13 +41,22 @@ For a single build and the dependency integration test, use
 
 ## Documentation
 
-- [Core integration and component guides](docs/nom_core/README.md)
-- [Build guide](docs/kit/build.md) and [development recipes](docs/kit/howto.md)
-- [Changelog](CHANGELOG.md)
-- [Agent instructions](AGENTS.md)
+- [Core integration and component guides][nom-core]
+- [Build guide][build] and [development recipes][guide]
+- [Changelog][changelog]
+- [Agent instructions][agents]
 
 ## License
 
-This project is licensed under [MIT](LICENSE). Copyright belongs to Alexey Tkachenko.
-The synchronized build kit retains its [MIT notice](cmake/kit/LICENSE); third-party
+This project is licensed under [MIT][license]. Copyright belongs to Alexey Tkachenko.
+The synchronized build kit retains its [MIT notice][mit]; third-party
 dependencies retain their own licenses.
+
+[nom-core]: docs/nom_core/README.md
+[toolchain]: docs/kit/build.md#toolchain
+[build]: docs/kit/build.md
+[guide]: docs/kit/howto.md
+[changelog]: CHANGELOG.md
+[agents]: AGENTS.md
+[license]: LICENSE
+[mit]: cmake/kit/LICENSE

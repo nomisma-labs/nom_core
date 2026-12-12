@@ -1,10 +1,16 @@
 # Changelog
 
-Notable changes to this repo. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and versions follow [Semantic Versioning](https://semver.org); how to release:
-[docs/kit/build.md](docs/kit/build.md#versioning).
+Notable changes to this repo. The format follows [Keep a Changelog][format],
+and versions follow [Semantic Versioning][semver]; how to release:
+[docs/kit/build.md][versioning].
 
 ## [Unreleased]
+
+## [0.7.5] - 2026-12-13
+
+- Move Markdown link definitions to the end of each document and sync the shared kit from
+  `cmake_template` v0.14.3.
+- Pin `base` v0.11.1, `assembly` v0.6.3, `json_config` v0.9.4 and `spd_logger` v0.11.4.
 
 ## [0.7.4] - 2026-12-09
 
@@ -85,3 +91,7 @@ and versions follow [Semantic Versioning](https://semver.org); how to release:
 - Pin `base v0.5.0`, `assembly v0.6.0`, `spd_logger v0.9.0` and `json_config v0.7.0`,
   declaring direct dependencies before population to select one shared `base` instance.
 - Add a dependency integration test and documentation for the initial repository scope.
+
+[format]: https://keepachangelog.com/en/1.1.0/
+[semver]: https://semver.org
+[versioning]: docs/kit/build.md#versioning

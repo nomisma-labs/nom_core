@@ -13,7 +13,7 @@ nom_app(example IMPORT_STD SOURCES main.cpp DEPS nom::core)
 ```
 
 Use the usual Nomisma toolchain setup for `import std` before `project()`; see the
-[build guide](../kit/build.md#modules). For an installed copy, use
+[build guide][modules]. For an installed copy, use
 `find_package(nom_core CONFIG REQUIRED)` before declaring the consumer target.
 The installed package finds its component packages and provides module sources for the
 consumer's compiler to build.
@@ -34,10 +34,10 @@ workaround macros. Include the header for the macros you use.
 
 | Repository | Re-exported modules | Guide |
 | --- | --- | --- |
-| `base` | `nom.config_types`, `nom.util` | [Common types and utilities](../../external/base/README.md) |
-| `assembly` | `nom.assembly` | [Component composition and event routing](../../external/assembly/README.md) |
-| `spd_logger` | `nom.spd_logger` | [Operational logging](../../external/spd_logger/README.md) |
-| `json_config` | `nom.json_config` | [JSON configuration](../../external/json_config/README.md) |
+| `base` | `nom.config_types`, `nom.util` | [Common types and utilities][base] |
+| `assembly` | `nom.assembly` | [Component composition and event routing][assembly] |
+| `spd_logger` | `nom.spd_logger` | [Operational logging][spd-logger] |
+| `json_config` | `nom.json_config` | [JSON configuration][json-config] |
 
 A consumer can still link and import individual components when it needs a narrower set
 of dependencies. Re-exports preserve the original types, names and module ownership.
@@ -105,5 +105,14 @@ Keep the same selection when adding services that also depend on core components
 
 Run `cmake --workflow --preset ci` for the build and integration suite; the `dev` preset
 excludes integration tests. The exact template revision is recorded in `.template_ref`.
-See the [build guide](../kit/build.md), [recipes](../kit/howto.md), and
-[shared documentation index](../kit/README.md).
+See the [build guide][build], [recipes][guide], and
+[shared documentation index][kit].
+
+[modules]: ../kit/build.md#modules
+[base]: ../../external/base/README.md
+[assembly]: ../../external/assembly/README.md
+[spd-logger]: ../../external/spd_logger/README.md
+[json-config]: ../../external/json_config/README.md
+[build]: ../kit/build.md
+[guide]: ../kit/howto.md
+[kit]: ../kit/README.md
