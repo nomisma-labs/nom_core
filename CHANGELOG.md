@@ -6,6 +6,11 @@ and versions follow [Semantic Versioning][semver]; how to release:
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-20
+
+- Re-export `json_config` v0.10.0 through `nom.core`. Callers can pass parsed
+  options to `print_config_check<Config>()` and see the lookup when a full check fails.
+
 ## [0.7.5] - 2026-12-13
 
 - Move Markdown link definitions to the end of each document and sync the shared kit from
