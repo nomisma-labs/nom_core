@@ -6,6 +6,11 @@ and versions follow [Semantic Versioning][semver]; how to release:
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-22
+
+- Re-export `json_config` v0.11.0 through `nom.core` for deferred mapping with
+  `nom::jcfg::raw_config` and generated configuration stage and source names.
+
 ## [0.8.0] - 2026-12-20
 
 - Re-export `json_config` v0.10.0 through `nom.core`. Callers can pass parsed
