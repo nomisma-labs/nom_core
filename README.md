@@ -18,10 +18,10 @@ and source or installed-package consumption.
 
 | Repository | Pin | Purpose |
 | --- | --- | --- |
-| `base` | `v0.11.1` | Common types and utilities |
+| `base` | `v0.11.2` | Common types and utilities |
 | `assembly` | `v0.6.3` | Component composition and event routing |
-| `spd_logger` | `v0.11.4` | Operational logging |
-| `json_config` | `v0.9.4` | JSON configuration mapping, loading and generation |
+| `spd_logger` | `v0.11.5` | Operational logging |
+| `json_config` | `v0.11.1` | JSON configuration mapping, loading and generation |
 
 Dependencies are Git submodules under `external/`. CMake declares all four pins before
 loading them, so `spd_logger` and `json_config` share the selected `base` instance.
