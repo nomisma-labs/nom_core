@@ -6,6 +6,11 @@ and versions follow [Semantic Versioning][semver]; how to release:
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-29
+
+- Pin `base` v0.11.2, `json_config` v0.11.1 and `spd_logger` v0.11.5 for macOS builds
+  with Clang 22.
+
 ## [0.9.0] - 2026-12-22
 
 - Re-export `json_config` v0.11.0 through `nom.core` for deferred mapping with
